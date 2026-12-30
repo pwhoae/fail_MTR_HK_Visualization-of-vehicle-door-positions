@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/pwhoae/fail_MTR_HK_Visualization-of-vehicle-door-positions/main/img.PNG" alt="MTR HK Visualization of vehicle door positions">
+
 # 港鐵 MTR｜停靠站 · 車門位置指示 對應可視化
 
 以深圳地鐵 11 號線「南山站」月台指示為參照，轉譯成香港港鐵（MTR）視覺語言的單檔互動可視化，並收錄全港 10 條重鐵路線、98 個車站與港鐵官方車站位置圖對照。
